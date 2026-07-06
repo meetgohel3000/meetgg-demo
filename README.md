@@ -1,2 +1,3 @@
 # meetgg-demo
-This is my First git repository
+This is my First Git repository.
+My name is meet gohel
